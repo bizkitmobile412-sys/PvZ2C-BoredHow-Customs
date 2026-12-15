@@ -1,0 +1,453 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Name": "圣诞战争",
+				"LevelNumber": 1,
+				"Description": "嚯嚯嚯",
+				"StageModule": "RTID(ColdEventStage@CurrentLevel)",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"StartingSun": 200,
+				"VictoryModule": "RTID(VictoryOutro@LevelModules)",
+				"MusicType": "MainPath",
+				"Modules": [
+					"RTID(DefaultCustomLevel@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"ColdEventStage"
+			],
+			"objclass": "StageModuleProperties",
+			"objdata": {
+				"ResourceGroupNames": [
+					"Egypt_Gravestone",
+					"Game_Tombstones_Dynamic",
+					"Tombstone_Dark_Effects",
+					"DelayLoad_Background_Uncharted_Iceage",
+					"AudioTutorial"
+				],
+				"GroupsToUnloadForAds": [
+					"DelayLoad_Background_Uncharted_Iceage"
+				],
+				"StagePrefix": "uncharted_iceage",
+				"BackgroundResourceGroup": "DelayLoad_Background_Uncharted_Iceage",
+				"BackgroundImagePrefix": "IMAGE_BACKGROUNDS_UNCHARTED_ICEAGE",
+				"LevelPowerupSet": "LevelPowerupsDefault",
+				"BasicZombieTypeName": "iceage",
+				"FlagZombieTypeName": "iceage_flag",
+				"Armor1ZombieTypeName": "iceage_armor1",
+				"Armor2ZombieTypeName": "iceage_armor2",
+				"MusicSuffix": "Modern",
+				"AmbientAudioSuffix": "Amb_Tutorial_Garden_BG_LP",
+				"RailcartDefaultTypeName": "railcart_tutotial",
+				"GravestoneDefaultTypeName": "gravestone_tutorial",
+				"DisabledStreetCells": [
+					{
+						"mX": 0,
+						"mY": 0
+					},
+					{
+						"mX": 0,
+						"mY": 1
+					},
+					{
+						"mX": 0,
+						"mY": 2
+					},
+					{
+						"mX": 0,
+						"mY": 3
+					},
+					{
+						"mX": 0,
+						"mY": 4
+					},
+					{
+						"mX": 0,
+						"mY": 5
+					},
+					{
+						"mX": 0,
+						"mY": 6
+					},
+					{
+						"mX": 0,
+						"mY": 7
+					},
+					{
+						"mX": 0,
+						"mY": 8
+					},
+					{
+						"mX": 0,
+						"mY": 9
+					},
+					{
+						"mX": 1,
+						"mY": 0
+					},
+					{
+						"mX": 1,
+						"mY": 1
+					},
+					{
+						"mX": 1,
+						"mY": 2
+					},
+					{
+						"mX": 1,
+						"mY": 3
+					},
+					{
+						"mX": 1,
+						"mY": 4
+					},
+					{
+						"mX": 1,
+						"mY": 5
+					},
+					{
+						"mX": 1,
+						"mY": 6
+					},
+					{
+						"mX": 1,
+						"mY": 7
+					},
+					{
+						"mX": 1,
+						"mY": 8
+					},
+					{
+						"mX": 1,
+						"mY": 9
+					},
+					{
+						"mX": 2,
+						"mY": 0
+					},
+					{
+						"mX": 2,
+						"mY": 1
+					},
+					{
+						"mX": 2,
+						"mY": 2
+					},
+					{
+						"mX": 2,
+						"mY": 3
+					},
+					{
+						"mX": 2,
+						"mY": 4
+					},
+					{
+						"mX": 2,
+						"mY": 5
+					},
+					{
+						"mX": 2,
+						"mY": 6
+					},
+					{
+						"mX": 2,
+						"mY": 7
+					},
+					{
+						"mX": 2,
+						"mY": 8
+					},
+					{
+						"mX": 2,
+						"mY": 9
+					},
+					{
+						"mX": 3,
+						"mY": 9
+					},
+					{
+						"mX": 5,
+						"mY": 9
+					},
+					{
+						"mX": 7,
+						"mY": 9
+					},
+					{
+						"mX": 7,
+						"mY": 8
+					},
+					{
+						"mX": 7,
+						"mY": 7
+					},
+					{
+						"mX": 8,
+						"mY": 9
+					},
+					{
+						"mX": 8,
+						"mY": 8
+					},
+					{
+						"mX": 8,
+						"mY": 7
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"DynamicZombies": [
+					{
+						"PointIncrementPerWave": 0,
+						"StartingPoints": 0,
+						"StartingWave": 0,
+						"ZombiePool": [],
+						"ZombieLevel": []
+					}
+				],
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					"flamelady"
+				],
+				"PlantWhiteList": [],
+				"PlantBlackList": [],
+				"SelectionMethod": "chooser",
+				"OverrideSeedSlotsCount": 8
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"WaveCount": 3,
+				"FlagWaveInterval": 10,
+				"ZombieCountDownFirstWaveSecs": 12,
+				"ZombieCountDownFirstWaveConveyorSecs": 5,
+				"ZombieCountDownHugeWaveDelay": 5,
+				"MaxNextWaveHealthPercentage": 0.85,
+				"MinNextWaveHealthPercentage": 0.7,
+				"Waves": [
+					[
+						"RTID(Wave1JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3JitteredEvent0@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(snow_ball@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(snow_boss@CurrentLevel)",
+						"Row": 3
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"snow_ball_props_1"
+			],
+			"objclass": "SnowBallProps",
+			"objdata": {
+				"BurstDelay": 10,
+				"Speed": 0,
+				"Hitpoints": 11000,
+				"EatDPS": 4000,
+				"SnowBallSizeIncreasesCount": 8,
+				"SnowBallMaxMovingSpeed": 0.5,
+				"SpeedDecreasePerProjectile": 0.1,
+				"SpeedIncreasePerZombieTouch": 0.2,
+				"HitPointIncreasePerSizeIncreased": 200,
+				"CanSpawnPlantFood": false,
+				"IsValidPinchTarget": false,
+				"SizeType": "mid",
+				"HeadDropFraction": -1,
+				"ArmDropFraction": -1,
+				"TargetByWhitelist": {
+					"ListType": "whitelist",
+					"List": [
+						"iceburg",
+						"snapdragon",
+						"potatomine",
+						"springbean",
+						"jalapeno",
+						"bonkchoy",
+						"chomper",
+						"lavaguava",
+						"toadstool",
+						"stallia",
+						"endurian",
+						"chardguard",
+						"levitater",
+						"jewelrabbit"
+					]
+				},
+				"HitRect": {
+					"mX": -5,
+					"mY": 10,
+					"mWidth": 64,
+					"mHeight": 55
+				},
+				"AttackRect": {
+					"mX": 5,
+					"mY": 10,
+					"mWidth": 54,
+					"mHeight": 55
+				},
+				"Cost": 150,
+				"FirstWave": 1,
+				"WavePointCost": 100,
+				"Weight": 0,
+				"ArtCenter": {
+					"x": 57,
+					"y": 126
+				},
+				"ShadowOffset": {
+					"x": -9,
+					"y": 0,
+					"z": 1.3
+				},
+				"GroundTrackName": "ground_swatch",
+				"ZombieLevelStats": [
+					{
+						"AttackLevel": 1,
+						"HitPointsLevel": 1
+					},
+					{
+						"AttackLevel": 2,
+						"HitPointsLevel": 2
+					},
+					{
+						"AttackLevel": 3,
+						"HitPointsLevel": 3
+					},
+					{
+						"AttackLevel": 4.5,
+						"HitPointsLevel": 4.5
+					},
+					{
+						"AttackLevel": 5,
+						"HitPointsLevel": 5
+					}
+				],
+				"EnableEliteImmunities": true,
+				"EnableEliteScale": true,
+				"EliteScale": 1.2
+			}
+		},
+		{
+			"aliases": [
+				"snow_boss"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"TypeName": "snow_ball",
+				"ZombieClass": "ZombieSnowBall",
+				"Properties": "RTID(snow_ball_props_1@CurrentLevel)",
+				"ResourceGroups": [
+					"ZombieChristmasSnowballPusherGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_SnowBall",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_CHRISTMAS_SNOWBALL_PUSHER_SNOWBALL",
+				"Placeable": false,
+				"BoardAlmanac": false,
+				"HomeWorld": "christmas",
+				"Resistences": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0
+				]
+			}
+		}
+	],
+	"version": 1
+}

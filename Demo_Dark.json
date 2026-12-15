@@ -1,0 +1,1316 @@
+{
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "黑暗世界",
+        "LevelNumber": 1,
+        "Description": "即将推出...",
+        "StageModule": "RTID(Demo_DarkStage@CurrentLevel)",
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "StartingSun": 200,
+        "VictoryModule": "RTID(VictoryOutro@LevelModules)",
+        "MusicType": "MainPath",
+        "Modules": [
+          "RTID(DefaultCustomLevel@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Demo_DarkStage"
+      ],
+      "objclass": "DarkStageProperties",
+      "objdata": {
+        "ResourceGroupNames": [
+          "Egypt_Gravestone",
+          "Game_Tombstones_Dynamic",
+          "DelayLoad_Background_Dark",
+          "Tombstone_Dark_Effects",
+          "Tombstone_Dark_Sun",
+          "Tombstone_Dark_Special",
+          "ZombieDarkBasicGroup"
+        ],
+        "GroupsToUnloadForAds": [
+          "DelayLoad_Background_Dark"
+        ],
+        "BelongsToWorld": "dark",
+        "StagePrefix": "dark",
+        "BackgroundResourceGroup": "DelayLoad_Background_Dark",
+        "BackgroundImagePrefix": "IMAGE_BACKGROUNDS_DARK",
+        "BackgroundImageLeft": "TEXTURE_LEFT",
+        "BackgroundImageMiddle": "TEXTURE",
+        "BackgroundImageRight": "TEXTURE_RIGHT",
+        "BasicZombieTypeName": "dark",
+        "FlagZombieTypeName": "dark_flag",
+        "Armor1ZombieTypeName": "dark_armor1",
+        "Armor2ZombieTypeName": "dark_armor2",
+        "Armor3ZombieTypeName": "dark_armor3",
+        "RailcartDefaultTypeName": "railcart_cowboy",
+        "DirtSpawnEffectName": "POPANIM_EFFECTS_TOMB_DIRT",
+        "GravestoneDefaultTypeName": "gravestone_dark",
+        "MusicSuffix": "Future",
+        "DisabledStreetCells": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 1
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 0,
+            "mY": 5
+          },
+          {
+            "mX": 0,
+            "mY": 6
+          },
+          {
+            "mX": 0,
+            "mY": 7
+          },
+          {
+            "mX": 0,
+            "mY": 8
+          },
+          {
+            "mX": 0,
+            "mY": 9
+          },
+          {
+            "mX": 1,
+            "mY": 0
+          },
+          {
+            "mX": 1,
+            "mY": 1
+          },
+          {
+            "mX": 1,
+            "mY": 2
+          },
+          {
+            "mX": 1,
+            "mY": 3
+          },
+          {
+            "mX": 1,
+            "mY": 4
+          },
+          {
+            "mX": 1,
+            "mY": 5
+          },
+          {
+            "mX": 1,
+            "mY": 6
+          },
+          {
+            "mX": 1,
+            "mY": 7
+          },
+          {
+            "mX": 1,
+            "mY": 8
+          },
+          {
+            "mX": 1,
+            "mY": 9
+          },
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 2,
+            "mY": 5
+          },
+          {
+            "mX": 2,
+            "mY": 6
+          },
+          {
+            "mX": 2,
+            "mY": 7
+          },
+          {
+            "mX": 2,
+            "mY": 8
+          },
+          {
+            "mX": 2,
+            "mY": 9
+          },
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 3,
+            "mY": 8
+          },
+          {
+            "mX": 3,
+            "mY": 9
+          },
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 8
+          },
+          {
+            "mX": 4,
+            "mY": 9
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 8
+          },
+          {
+            "mX": 5,
+            "mY": 9
+          },
+          {
+            "mX": 6,
+            "mY": 0
+          },
+          {
+            "mX": 6,
+            "mY": 8
+          },
+          {
+            "mX": 6,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 0
+          },
+          {
+            "mX": 7,
+            "mY": 8
+          },
+          {
+            "mX": 7,
+            "mY": 9
+          },
+          {
+            "mX": 8,
+            "mY": 0
+          },
+          {
+            "mX": 8,
+            "mY": 8
+          },
+          {
+            "mX": 8,
+            "mY": 9
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {
+            "PointIncrementPerWave": 0,
+            "StartingPoints": 0,
+            "StartingWave": 0,
+            "ZombiePool": [],
+            "ZombieLevel": []
+          }
+        ],
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [
+          "starfruit",
+          "lightningreed"
+        ],
+        "PlantWhiteList": [],
+        "PlantBlackList": [],
+        "SelectionMethod": "chooser",
+        "OverrideSeedSlotsCount": 8
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 5,
+        "FlagWaveInterval": 10,
+        "ZombieCountDownFirstWaveSecs": 12,
+        "ZombieCountDownFirstWaveConveyorSecs": 5,
+        "ZombieCountDownHugeWaveDelay": 5,
+        "MaxNextWaveHealthPercentage": 0.85,
+        "MinNextWaveHealthPercentage": 0.7,
+        "Waves": [
+          [
+            "RTID(Wave1JitteredEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2JitteredEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3JitteredEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4JitteredEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5JitteredEvent0@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1JitteredEvent0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(pole_warrior@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_selfexplode@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(demo_dark@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(pole_warrior@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(kongfu_selfexplode@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(demo_dark@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "pole_vaulting_props_1"
+      ],
+      "objclass": "ZombiePoleVaultingProps",
+      "objdata": {
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "AttackRect": {
+          "mX": -30,
+          "mY": 0,
+          "mWidth": 40,
+          "mHeight": 95
+        },
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "Cost": 150,
+        "EatDPS": 100,
+        "GroundTrackName": "ground_swatch",
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "Hitpoints": 350,
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "Speed": 0.37,
+        "SpeedForNoPole": 0.185,
+        "WavePointCost": 500,
+        "Weight": 3000,
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness6"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "pole_warrior"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "pole_vaulting",
+        "ZombieClass": "ZombiePoleVaulting",
+        "Properties": "RTID(pole_vaulting_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombiePoleVaultingGroup",
+          "ZombiePoleVaultingEffects"
+        ],
+        "AudioGroups": [
+          "ZombiePoleVaultingAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_PoleVaulting",
+        "RecommendPlants": [
+          "tallnut"
+        ],
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_POLE_VAULTING",
+        "HomeWorld": "modern",
+        "BoardAlmanac": true,
+        "AlmanacBackdropName": "warp"
+      }
+    },
+    {
+      "aliases": [
+        "eighties_props_1"
+      ],
+      "objclass": "ZombiePropertySheet",
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 135,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 150,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness1"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "demo_dark"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "eighties",
+        "ZombieClass": "ZombieEightiesBasic",
+        "Properties": "RTID(eighties_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieEightiesBasicGroup"
+        ],
+        "AudioGroups": [],
+        "AnimRigClass": "ZombieAnimRig_EightiesBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EIGHTIES_BASIC",
+        "HomeWorld": "eighties",
+        "IsBasicZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave2JitteredEvent0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(demo_dark@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(demo_dark_armor2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_imp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(demo_dark@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(demo_dark_armor2@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(west_bull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_imp@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "eighties_armor2_props_1"
+      ],
+      "objclass": "ZombiePropertySheet",
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 135,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "Helm": "bucket",
+        "HelmHitpoints": 1100,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 150,
+        "WavePointCost": 400,
+        "Weight": 4000,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "ShadowOffset": {
+          "x": 5,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "demo_dark_armor2"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "eighties_armor2",
+        "ZombieClass": "ZombieEightiesBasic",
+        "Properties": "RTID(eighties_armor2_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieEightiesBasicGroup"
+        ],
+        "AudioGroups": [],
+        "AnimRigClass": "ZombieAnimRig_EightiesBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EIGHTIES_BASIC",
+        "HomeWorld": "eighties",
+        "IsBasicZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "Wave3JitteredEvent0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(demo_dark_imp@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(seagull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(demo_dark_imp@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(seagull@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(barrelroller@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cannon@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "egypt_imp_props_1"
+      ],
+      "objclass": "ZombiePropertySheet",
+      "objdata": {
+        "Speed": 0.22,
+        "Hitpoints": 135,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": false,
+        "SizeType": "small",
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 80
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 125
+        },
+        "HypnoshroomEffectOffset": {
+          "x": -6,
+          "y": 36
+        },
+        "Cost": 150,
+        "FirstWave": 1,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "ArtCenter": {
+          "x": 102,
+          "y": 124
+        },
+        "ShadowOffset": {
+          "x": 5,
+          "y": 0,
+          "z": 0.8
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness1"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed3"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "demo_dark_imp"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "egypt_imp",
+        "ZombieClass": "ZombieImp",
+        "Properties": "RTID(egypt_imp_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieEgyptImpGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Imp",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_IMP",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "egypt",
+        "Placeable": false
+      }
+    },
+    {
+      "aliases": [
+        "Wave4JitteredEvent0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(demo_dark_armor3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(demo_dark_gargantuar@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(piano@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(crow@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(demo_dark_armor3@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(demo_dark_gargantuar@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(piano@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(crow@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "dark_armor3_props_1"
+      ],
+      "objclass": "ZombiePropertySheet",
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 135,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "Helm": "crown",
+        "HelmHitpoints": 1600,
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 125
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 125
+        },
+        "Cost": 250,
+        "FirstWave": 1,
+        "WavePointCost": 600,
+        "Weight": 4500,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness4"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "demo_dark_armor3"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "dark_armor3",
+        "ZombieClass": "ZombieBasic",
+        "Properties": "RTID(dark_armor3_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieDarkBasicGroup"
+        ],
+        "AudioGroups": [
+          "ZombieDarkAgesBasicAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_DarkBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "dark",
+        "IsBasicZombie": true
+      }
+    },
+    {
+      "aliases": [
+        "future_gargantuar_props_1"
+      ],
+      "objclass": "ZombieGargantuarMechProps",
+      "objdata": {
+        "Speed": 0.16,
+        "Hitpoints": 1800,
+        "EatDPS": 0,
+        "CanSpawnPlantFood": false,
+        "ExplodesWhenMowed": false,
+        "NormalDeathWhenMowed": true,
+        "IsValidPinchTarget": false,
+        "SizeType": "big",
+        "HeadDropFraction": 0,
+        "ArmDropFraction": -1,
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 50,
+          "mHeight": 95
+        },
+        "HypnoshroomEffectOffset": {
+          "x": 0,
+          "y": 120
+        },
+        "Cost": 600,
+        "FirstWave": 7,
+        "WavePointCost": 2500,
+        "Weight": 2500,
+        "ImpType": "future_imp",
+        "MinPosXThrowImp": 400,
+        "ThrowImpDuration": 1,
+        "ImpTargetColumn": 2,
+        "ImpApex": 350,
+        "ImpFlightTime": 1.5,
+        "ImpSpawnOffset": {
+          "x": 71,
+          "y": 2,
+          "z": 105
+        },
+        "SmashDuration": 2,
+        "SmashDamage": 1500,
+        "StaticArtImageAsset": "IMAGE_GARGANTUAR",
+        "ArtScale": 0.55,
+        "HealthThresholdToImpAmmoLayers": [
+          {
+            "HealthPercentThrowImp": 0.5,
+            "ProjectileLayersToHide": [
+              "pod"
+            ]
+          }
+        ],
+        "EyeLaserDelayBetweenShots": 12.5,
+        "EyeLaserWarmUpTime": 0.1,
+        "EyeLaserSweepTime": 1,
+        "EyeLaserTotalDamage": 1000,
+        "EyeLaserMinDistance": 100,
+        "EyeLaserMaxDistance": 500,
+        "EyeLaserSweepLength": 90,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "ShadowOffset": {
+          "x": 5,
+          "y": 0,
+          "z": 1.4
+        },
+        "AlmanacOffset": {
+          "x": 20,
+          "y": 70
+        },
+        "AlmanacScale": 0.8,
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness7"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed1"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "SoundOnWalk": "Play_Zomb_Future_Gargantuar_Mvmt_Foley",
+        "SoundOnActivate": "Play_Zomb_Future_Gargantuar_Mvmt_Activate",
+        "SoundOnDeactivate": "Play_Zomb_Future_Gargantuar_Mvmt_Deactivate",
+        "SoundOnSmash": "Play_Zomb_Future_Gargantuar_Mvmt_Attack",
+        "SoundOnCannon": "Play_Zomb_Future_Gargantuar_Mvmt_Cannon",
+        "SoundOnDeath": "Play_Zomb_Future_Gargantuar_Mvmt_Death",
+        "CanBeFlickedOff": false,
+        "FlickIsLaneRestricted": true,
+        "MetallicBodyParts": true
+      }
+    },
+    {
+      "aliases": [
+        "demo_dark_gargantuar"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "future_gargantuar",
+        "ZombieClass": "ZombieGargantuarMech",
+        "Properties": "RTID(future_gargantuar_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieFutureGargantuarGroup",
+          "ZombieFutureImpGroup",
+          "EMPeachEffects",
+          "ZombieGargantuarEffects"
+        ],
+        "AudioGroups": [
+          "ZombieFutureGargantuarAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Mech",
+        "PopAnim": "POPANIM_ZOMBIE_GARGANTUAR",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "future"
+      }
+    },
+    {
+      "aliases": [
+        "chicken_props_1"
+      ],
+      "objclass": "ZombieChickenProps",
+      "objdata": {
+        "Speed": 2,
+        "Hitpoints": 100,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": false,
+        "IsValidPinchTarget": false,
+        "SizeType": "small",
+        "HeadDropFraction": -1,
+        "ArmDropFraction": -1,
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 60
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 40
+        },
+        "HypnoshroomEffectOffset": {
+          "x": 0,
+          "y": 43
+        },
+        "Cost": 25,
+        "FirstWave": 1,
+        "WavePointCost": 10,
+        "Weight": 50,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "ShadowScaling": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "GroundTrackName": "none",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness0"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed5"
+          }
+        ],
+        "BucketPercentage": 0.2,
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "crow"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "chicken",
+        "ZombieClass": "ZombieChicken",
+        "Properties": "RTID(chicken_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieWestChickenFarmerGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Chicken",
+        "PopAnim": "POPANIM_ZOMBIE_CHICKEN",
+        "Placeable": false,
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "cowboy"
+      }
+    },
+    {
+      "aliases": [
+        "Wave5JitteredEvent0"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack_disco@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_vortex_wizard@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(pole_warrior@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(future_jetpack_disco@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(dark_vortex_wizard@CurrentLevel)"
+          },
+          {
+            "Type": "RTID(pole_warrior@CurrentLevel)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "kongfu_qigong_props_1"
+      ],
+      "objclass": "ZombieQigongProps",
+      "objdata": {
+        "Speed": 0.14,
+        "Hitpoints": 300,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 200,
+        "FirstWave": 3,
+        "WavePointCost": 250,
+        "Weight": 3000,
+        "LaunchCountdown": 7,
+        "RestTime": 3,
+        "TimeToTravel": 1.5,
+        "Apex": 250,
+        "StunTime": 2.5,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness1"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed1"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "dark_vortex_wizard"
+      ],
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "kongfu_qigong",
+        "ZombieClass": "ZombieQigong",
+        "Properties": "RTID(kongfu_qigong_props_1@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieKongFuQigongGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Qigong",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_KONGFU_QIGONG",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "kongfu"
+      }
+    }
+  ],
+  "version": 1
+}
