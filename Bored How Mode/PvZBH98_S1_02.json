@@ -1,0 +1,304 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Name": "锤子是打不坏的",
+				"LevelNumber": 2,
+				"Description": "成为气功大师！",
+				"StageModule": "RTID(KongfuStage@LevelModules)",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"StartingSun": 200,
+				"VictoryModule": "RTID(VictoryOutro@LevelModules)",
+				"MusicType": "MainPath",
+				"Modules": [
+					"RTID(DefaultCustomLevel@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"DynamicZombies": [
+					{
+						"PointIncrementPerWave": 0,
+						"StartingPoints": 0,
+						"StartingWave": 0,
+						"ZombiePool": [],
+						"ZombieLevel": []
+					}
+				],
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					"hammerflower",
+					"byttneriameteorhammer"
+				],
+				"PlantWhiteList": [],
+				"PlantBlackList": [],
+				"SelectionMethod": "chooser",
+				"GlobalLevel": 1,
+				"OverrideSeedSlotsCount": 8
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"WaveCount": 4,
+				"FlagWaveInterval": 10,
+				"ZombieCountDownFirstWaveSecs": 12,
+				"ZombieCountDownFirstWaveConveyorSecs": 5,
+				"ZombieCountDownHugeWaveDelay": 5,
+				"MaxNextWaveHealthPercentage": 0.85,
+				"MinNextWaveHealthPercentage": 0.7,
+				"Waves": [
+					[
+						"RTID(Wave1JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4JitteredEvent0@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(kongfu_hammer@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(GodHammer@CurrentLevel)",
+						"Row": 3
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"kongfu_hammer_props_1"
+			],
+			"objclass": "ZombieHammerProps",
+			"objdata": {
+				"Speed": 0.16,
+				"Hitpoints": 6000,
+				"EatDPS": 200,
+				"CanSpawnPlantFood": true,
+				"SizeType": "small",
+				"HitRect": {
+					"mX": 10,
+					"mY": 10,
+					"mWidth": 32,
+					"mHeight": 95
+				},
+				"AttackRect": {
+					"mX": 15,
+					"mY": 0,
+					"mWidth": 20,
+					"mHeight": 95
+				},
+				"ChargeAttackRect": {
+					"mX": -45,
+					"mY": 0,
+					"mWidth": 140,
+					"mHeight": 76
+				},
+				"ChargeDamage": 100,
+				"Cost": 100,
+				"FirstWave": 3,
+				"WavePointCost": 250,
+				"Weight": 3000,
+				"LaunchCountdown": 5,
+				"RestTime": 3,
+				"TimeToTravel": 1.5,
+				"Apex": 250,
+				"StunTime": 3,
+				"ArtCenter": {
+					"x": 100,
+					"y": 130
+				},
+				"ShadowOffset": {
+					"x": 0,
+					"y": 0,
+					"z": 1.2
+				},
+				"GroundTrackName": "ground_swatch",
+				"ZombieStats": [
+					{
+						"Type": "toughness",
+						"Value": "toughness1"
+					},
+					{
+						"Type": "speed",
+						"Value": "speed1"
+					}
+				],
+				"ZombieLevelStats": [
+					{
+						"AttackLevel": 1,
+						"HitPointsLevel": 1
+					},
+					{
+						"AttackLevel": 2,
+						"HitPointsLevel": 2
+					},
+					{
+						"AttackLevel": 3,
+						"HitPointsLevel": 3
+					},
+					{
+						"AttackLevel": 4.5,
+						"HitPointsLevel": 4.5
+					},
+					{
+						"AttackLevel": 5,
+						"HitPointsLevel": 5
+					}
+				],
+				"EnableEliteScale": true,
+				"EliteScale": 1.2,
+				"EnableEliteImmunities": true
+			}
+		},
+		{
+			"aliases": [
+				"GodHammer"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"TypeName": "kongfu_hammer",
+				"ZombieClass": "ZombieHammer",
+				"Properties": "RTID(kongfu_hammer_props_1@CurrentLevel)",
+				"ResourceGroups": [
+					"KONGFU_HAMMER_ZOMBIE"
+				],
+				"AnimRigClass": "ZombieAnimRig_Hammer",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_KONGFU_HAMMER",
+				"BoardAlmanac": false,
+				"RecommendPlants": [
+					"cherry_bomb"
+				],
+				"HomeWorld": "kongfu",
+				"Resistences": [
+					0,
+					1,
+					0,
+					0,
+					0,
+					0,
+					0
+				]
+			}
+		}
+	],
+	"version": 1
+}

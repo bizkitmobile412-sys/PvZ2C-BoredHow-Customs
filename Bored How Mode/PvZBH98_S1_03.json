@@ -1,0 +1,693 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Name": "脑雾",
+				"LevelNumber": 3,
+				"Description": "我看不见！",
+				"StageModule": "RTID(FogCityStage@CurrentLevel)",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"StartingSun": 200,
+				"VictoryModule": "RTID(VictoryOutro@LevelModules)",
+				"MusicType": "MainPath",
+				"Modules": [
+					"RTID(DefaultCustomLevel@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(WarMist@CurrentLevel)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"FogCityStage"
+			],
+			"objclass": "LostCityStageProperties",
+			"objdata": {
+				"ResourceGroupNames": [
+					"DelayLoad_Background_LostCity_Compressed",
+					"Dirt_Spawn_LostCity",
+					"AudioLostCity"
+				],
+				"GroupsToUnloadForAds": [
+					"DelayLoad_Background_LostCity_Compressed"
+				],
+				"BelongsToWorld": "lostcity",
+				"StagePrefix": "lostcity",
+				"BackgroundResourceGroup": "DelayLoad_Background_LostCity_Compressed",
+				"BackgroundImagePrefix": "IMAGE_BACKGROUNDS_LOSTCITY",
+				"LevelPowerupSet": "LevelPowerupsDefault",
+				"BasicZombieTypeName": "lostcity",
+				"FlagZombieTypeName": "lostcity_flag",
+				"Armor1ZombieTypeName": "lostcity_armor1",
+				"Armor2ZombieTypeName": "lostcity_armor2",
+				"RailcartDefaultTypeName": "railcart_egypt",
+				"GravestoneDefaultTypeName": "gravestone_egypt",
+				"DirtSpawnEffectName": "POPANIM_EFFECTS_DIRT_SPAWN_LOSTCITY",
+				"MusicSuffix": "Beach",
+				"DisabledStreetCells": [
+					{
+						"mX": 0,
+						"mY": 0
+					},
+					{
+						"mX": 0,
+						"mY": 1
+					},
+					{
+						"mX": 0,
+						"mY": 2
+					},
+					{
+						"mX": 0,
+						"mY": 3
+					},
+					{
+						"mX": 0,
+						"mY": 4
+					},
+					{
+						"mX": 0,
+						"mY": 5
+					},
+					{
+						"mX": 0,
+						"mY": 6
+					},
+					{
+						"mX": 0,
+						"mY": 7
+					},
+					{
+						"mX": 0,
+						"mY": 8
+					},
+					{
+						"mX": 0,
+						"mY": 9
+					},
+					{
+						"mX": 1,
+						"mY": 0
+					},
+					{
+						"mX": 1,
+						"mY": 1
+					},
+					{
+						"mX": 1,
+						"mY": 2
+					},
+					{
+						"mX": 1,
+						"mY": 3
+					},
+					{
+						"mX": 1,
+						"mY": 4
+					},
+					{
+						"mX": 1,
+						"mY": 5
+					},
+					{
+						"mX": 1,
+						"mY": 6
+					},
+					{
+						"mX": 1,
+						"mY": 7
+					},
+					{
+						"mX": 1,
+						"mY": 8
+					},
+					{
+						"mX": 1,
+						"mY": 9
+					},
+					{
+						"mX": 2,
+						"mY": 0
+					},
+					{
+						"mX": 2,
+						"mY": 1
+					},
+					{
+						"mX": 2,
+						"mY": 2
+					},
+					{
+						"mX": 2,
+						"mY": 3
+					},
+					{
+						"mX": 2,
+						"mY": 4
+					},
+					{
+						"mX": 2,
+						"mY": 5
+					},
+					{
+						"mX": 2,
+						"mY": 6
+					},
+					{
+						"mX": 2,
+						"mY": 7
+					},
+					{
+						"mX": 2,
+						"mY": 8
+					},
+					{
+						"mX": 2,
+						"mY": 9
+					},
+					{
+						"mX": 6,
+						"mY": 0
+					},
+					{
+						"mX": 6,
+						"mY": 1
+					},
+					{
+						"mX": 6,
+						"mY": 7
+					},
+					{
+						"mX": 6,
+						"mY": 8
+					},
+					{
+						"mX": 6,
+						"mY": 9
+					},
+					{
+						"mX": 7,
+						"mY": 0
+					},
+					{
+						"mX": 7,
+						"mY": 6
+					},
+					{
+						"mX": 7,
+						"mY": 7
+					},
+					{
+						"mX": 7,
+						"mY": 8
+					},
+					{
+						"mX": 7,
+						"mY": 9
+					},
+					{
+						"mX": 8,
+						"mY": 0
+					},
+					{
+						"mX": 8,
+						"mY": 6
+					},
+					{
+						"mX": 8,
+						"mY": 7
+					},
+					{
+						"mX": 8,
+						"mY": 8
+					},
+					{
+						"mX": 8,
+						"mY": 9
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"DynamicZombies": [
+					{
+						"PointIncrementPerWave": 0,
+						"StartingPoints": 0,
+						"StartingWave": 0,
+						"ZombiePool": [],
+						"ZombieLevel": []
+					}
+				],
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [],
+				"PlantWhiteList": [],
+				"PlantBlackList": [],
+				"SelectionMethod": "chooser",
+				"OverrideSeedSlotsCount": 8
+			}
+		},
+		{
+			"aliases": [
+				"WarMist"
+			],
+			"objclass": "WarMistProperties",
+			"objdata": {
+				"m_iInitMistPosX": 0,
+				"m_iNormValX": 1000,
+				"m_iBloverEffectInterval": 15
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"WaveCount": 8,
+				"FlagWaveInterval": 4,
+				"ZombieCountDownFirstWaveSecs": 12,
+				"ZombieCountDownFirstWaveConveyorSecs": 5,
+				"ZombieCountDownHugeWaveDelay": 5,
+				"MaxNextWaveHealthPercentage": 0.85,
+				"MinNextWaveHealthPercentage": 0.7,
+				"Waves": [
+					[
+						"RTID(Wave1JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8JitteredEvent0@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(chicken@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(pirate_captain_parrot@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(west_bull@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(future_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(pirate_captain_parrot@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(west_bull@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(future_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(future_jetpack@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(dark_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(future_jetpack_veteran@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(future_jetpack@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(dark_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_fem_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(duckytube_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_shell@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(duckytube_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_shell@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_armor4@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_dodo@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_imp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lostcity_imp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_dodo@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lostcity_impporter@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_imp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lostcity_imp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(fairy_tale_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mausoleum_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(roman_shield_triad@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(roman_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lostcity_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(fairy_tale_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mausoleum_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(roman_shield_triad@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(roman_armor4@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(journey_to_the_west_catapult@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(heian_hanabi@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(steam_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(renai_gliding@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(journey_to_the_west_catapult@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(heian_hanabi@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(steam_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(renai_gliding@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(renai_perfumer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(renai_ballet@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(explorer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(renai_perfumer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(renai_ballet@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(explorer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(beach_fem_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(ShellsBells@CurrentLevel)",
+						"Row": 3
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"beach_shell_props_1"
+			],
+			"objclass": "ZombieBeachShellProps",
+			"objdata": {
+				"Speed": 0.1,
+				"Hitpoints": 2700,
+				"EatDPS": 4000,
+				"CanSpawnPlantFood": true,
+				"SizeType": "mid",
+				"AttackDPS": 1000,
+				"Helm": "shell",
+				"HelmHitpoints": 2000,
+				"HelmAbsorbsOverflowDamage": true,
+				"HitRect": {
+					"mX": -5,
+					"mY": 10,
+					"mWidth": 75,
+					"mHeight": 110
+				},
+				"AttackRect": {
+					"mX": -5,
+					"mY": 0,
+					"mWidth": 75,
+					"mHeight": 110
+				},
+				"Cost": 400,
+				"FirstWave": 4,
+				"WavePointCost": 450,
+				"Weight": 3000,
+				"ArtCenter": {
+					"x": 90,
+					"y": 125
+				},
+				"ShadowOffset": {
+					"x": 5,
+					"y": 0,
+					"z": 1.2
+				},
+				"GroundTrackName": "ground_swatch",
+				"SpeedLostShell": 0.185,
+				"EatDPSLostShell": 100,
+				"SizeTypeLostShell": "small",
+				"HitRectLostShell": {
+					"mX": 0,
+					"mY": 10,
+					"mWidth": 42,
+					"mHeight": 125
+				},
+				"AttackRectLostShell": {
+					"mX": 15,
+					"mY": 0,
+					"mWidth": 20,
+					"mHeight": 125
+				},
+				"ZombieStats": [
+					{
+						"Type": "toughness",
+						"Value": "toughness4"
+					},
+					{
+						"Type": "speed",
+						"Value": "speed2"
+					}
+				],
+				"ZombieLevelStats": [
+					{
+						"AttackLevel": 1,
+						"HitPointsLevel": 1
+					},
+					{
+						"AttackLevel": 2,
+						"HitPointsLevel": 2
+					},
+					{
+						"AttackLevel": 3,
+						"HitPointsLevel": 3
+					},
+					{
+						"AttackLevel": 4.5,
+						"HitPointsLevel": 4.5
+					},
+					{
+						"AttackLevel": 5,
+						"HitPointsLevel": 5
+					}
+				],
+				"EnableEliteScale": true,
+				"EliteScale": 1.2,
+				"EnableEliteImmunities": true
+			}
+		},
+		{
+			"aliases": [
+				"ShellsBells"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"TypeName": "beach_shell",
+				"ZombieClass": "ZombieBeachShell",
+				"Properties": "RTID(beach_shell_props_1@CurrentLevel)",
+				"ResourceGroups": [
+					"ZombieBeachShellGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_BeachShell",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_BEACH_SHELL",
+				"BoardAlmanac": false,
+				"RecommendPlants": [
+					"cherry_bomb"
+				],
+				"HomeWorld": "beach"
+			}
+		}
+	],
+	"version": 1
+}

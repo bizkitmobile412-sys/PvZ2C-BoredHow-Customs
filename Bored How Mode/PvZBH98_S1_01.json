@@ -1,0 +1,840 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Name": "全新",
+				"LevelNumber": 1,
+				"Description": "笑出来没关系",
+				"StageModule": "RTID(BoredHowStage@CurrentLevel)",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"StartingSun": 200,
+				"VictoryModule": "RTID(VictoryOutro@LevelModules)",
+				"MusicType": "MainPath",
+				"Modules": [
+					"RTID(DefaultCustomLevel@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"BoredHowStage"
+			],
+			"objclass": "StageModuleProperties",
+			"objdata": {
+				"ResourceGroupNames": [
+					"Game_Tombstones_Dynamic",
+					"AudioModern",
+					"DelayLoad_Background_Uncharted_No42Universe",
+					"Game_Tombstones_Dynamic"
+				],
+				"StagePrefix": "uncharted_no42_universe",
+				"BackgroundImagePrefix": "IMAGE_BACKGROUNDS_UNCHARTED_NO42_UNIVERSE",
+				"BackgroundImageLeft": "TEXTURE_LEFT",
+				"BackgroundImageMiddle": "TEXTURE",
+				"BackgroundImageRight": "TEXTURE_RIGHT",
+				"BasicZombieTypeName": "universe_uncharted_mini_gargantuar",
+				"FlagZombieTypeName": "tutorial_flag",
+				"Armor1ZombieTypeName": "universe_uncharted_armor1",
+				"Armor2ZombieTypeName": "universe_uncharted_armor2",
+				"MusicSuffix": "Tutorial",
+				"RailcartDefaultTypeName": "railcart_egypt",
+				"DirtSpawnEffectName": "POPANIM_EFFECTS_TOMB_DIRT",
+				"ZombieEventType": "sandstorm",
+				"DisabledStreetCells": [
+					{
+						"mX": 0,
+						"mY": 0
+					},
+					{
+						"mX": 0,
+						"mY": 1
+					},
+					{
+						"mX": 0,
+						"mY": 2
+					},
+					{
+						"mX": 0,
+						"mY": 3
+					},
+					{
+						"mX": 0,
+						"mY": 4
+					},
+					{
+						"mX": 0,
+						"mY": 5
+					},
+					{
+						"mX": 0,
+						"mY": 6
+					},
+					{
+						"mX": 0,
+						"mY": 7
+					},
+					{
+						"mX": 0,
+						"mY": 8
+					},
+					{
+						"mX": 0,
+						"mY": 9
+					},
+					{
+						"mX": 1,
+						"mY": 0
+					},
+					{
+						"mX": 1,
+						"mY": 1
+					},
+					{
+						"mX": 1,
+						"mY": 2
+					},
+					{
+						"mX": 1,
+						"mY": 3
+					},
+					{
+						"mX": 1,
+						"mY": 4
+					},
+					{
+						"mX": 1,
+						"mY": 5
+					},
+					{
+						"mX": 1,
+						"mY": 6
+					},
+					{
+						"mX": 1,
+						"mY": 7
+					},
+					{
+						"mX": 1,
+						"mY": 8
+					},
+					{
+						"mX": 1,
+						"mY": 9
+					},
+					{
+						"mX": 2,
+						"mY": 0
+					},
+					{
+						"mX": 2,
+						"mY": 1
+					},
+					{
+						"mX": 2,
+						"mY": 2
+					},
+					{
+						"mX": 2,
+						"mY": 3
+					},
+					{
+						"mX": 2,
+						"mY": 4
+					},
+					{
+						"mX": 2,
+						"mY": 5
+					},
+					{
+						"mX": 2,
+						"mY": 6
+					},
+					{
+						"mX": 2,
+						"mY": 7
+					},
+					{
+						"mX": 2,
+						"mY": 8
+					},
+					{
+						"mX": 2,
+						"mY": 9
+					},
+					{
+						"mX": 3,
+						"mY": 9
+					},
+					{
+						"mX": 3,
+						"mY": 8
+					},
+					{
+						"mX": 3,
+						"mY": 7
+					},
+					{
+						"mX": 4,
+						"mY": 9
+					},
+					{
+						"mX": 4,
+						"mY": 8
+					},
+					{
+						"mX": 5,
+						"mY": 9
+					},
+					{
+						"mX": 5,
+						"mY": 8
+					},
+					{
+						"mX": 5,
+						"mY": 7
+					},
+					{
+						"mX": 6,
+						"mY": 9
+					},
+					{
+						"mX": 6,
+						"mY": 8
+					},
+					{
+						"mX": 7,
+						"mY": 9
+					},
+					{
+						"mX": 7,
+						"mY": 8
+					},
+					{
+						"mX": 7,
+						"mY": 7
+					},
+					{
+						"mX": 7,
+						"mY": 6
+					},
+					{
+						"mX": 7,
+						"mY": 0
+					},
+					{
+						"mX": 7,
+						"mY": 1
+					},
+					{
+						"mX": 7,
+						"mY": 2
+					},
+					{
+						"mX": 8,
+						"mY": 9
+					},
+					{
+						"mX": 8,
+						"mY": 8
+					},
+					{
+						"mX": 8,
+						"mY": 7
+					},
+					{
+						"mX": 8,
+						"mY": 6
+					},
+					{
+						"mX": 8,
+						"mY": 2
+					},
+					{
+						"mX": 8,
+						"mY": 1
+					},
+					{
+						"mX": 8,
+						"mY": 0
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"DynamicZombies": [
+					{
+						"PointIncrementPerWave": 0,
+						"StartingPoints": 0,
+						"StartingWave": 0,
+						"ZombiePool": [],
+						"ZombieLevel": []
+					}
+				],
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					"heatherbot"
+				],
+				"PlantWhiteList": [],
+				"PlantBlackList": [],
+				"SelectionMethod": "chooser",
+				"GlobalLevel": 1,
+				"OverrideSeedSlotsCount": 8
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"WaveCount": 8,
+				"FlagWaveInterval": 4,
+				"ZombieCountDownFirstWaveSecs": 12,
+				"ZombieCountDownFirstWaveConveyorSecs": 5,
+				"ZombieCountDownHugeWaveDelay": 5,
+				"MaxNextWaveHealthPercentage": 0.85,
+				"MinNextWaveHealthPercentage": 0.7,
+				"Waves": [
+					[
+						"RTID(Wave1JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7JitteredEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8JitteredEvent0@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(summer_bug@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(summer_bug_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(summer_bug_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(summer_bug@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(summer_bug_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(summer_bug_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(zombie_snow_maker@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(christmas_piano@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(christmas_gargantuar2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zombie_snow_maker@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(christmas_piano@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(christmas_gargantuar2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(journey_to_the_west_allstar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(modern_allstar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(universe_uncharted_allstar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(journey_to_the_west_allstar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(modern_allstar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(universe_uncharted_allstar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(NewStar@CurrentLevel)",
+						"Row": 3
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"universe_uncharted_allstar_props_1"
+			],
+			"objclass": "UniverseUnchartedAllStarProps",
+			"objdata": {
+				"Speed": 0.2,
+				"Hitpoints": 8000,
+				"EatDPS": 100,
+				"Helm": "cone",
+				"HelmHitpoints": 0,
+				"CanSpawnPlantFood": true,
+				"HitRect": {
+					"mX": 5,
+					"mY": 10,
+					"mWidth": 42,
+					"mHeight": 95
+				},
+				"AttackRect": {
+					"mX": 10,
+					"mY": 0,
+					"mWidth": 30,
+					"mHeight": 95
+				},
+				"Cost": 150,
+				"WavePointCost": 1200,
+				"Weight": 3500,
+				"SmashDamage": 1500,
+				"RunningSpeedScale": 0.5,
+				"HealthPercent": 0.8,
+				"CollisionSpeedScale": 0.2,
+				"ArtCenter": {
+					"x": 100,
+					"y": 123
+				},
+				"ShadowOffset": {
+					"x": 0,
+					"y": 0,
+					"z": 1.2
+				},
+				"GroundTrackName": "ground_swatch",
+				"ZombieStats": [
+					{
+						"Type": "toughness",
+						"Value": "toughness5"
+					},
+					{
+						"Type": "speed",
+						"Value": "speed5"
+					}
+				],
+				"ZombieLevelStats": [
+					{
+						"AttackLevel": 1,
+						"HitPointsLevel": 1
+					},
+					{
+						"AttackLevel": 2,
+						"HitPointsLevel": 2
+					},
+					{
+						"AttackLevel": 3,
+						"HitPointsLevel": 3
+					},
+					{
+						"AttackLevel": 4.5,
+						"HitPointsLevel": 4.5
+					},
+					{
+						"AttackLevel": 5,
+						"HitPointsLevel": 5
+					}
+				],
+				"EnableEliteScale": true,
+				"EliteScale": 1.2,
+				"EnableEliteImmunities": true
+			}
+		},
+		{
+			"aliases": [
+				"NewStar"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"TypeName": "universe_uncharted_allstar",
+				"ZombieClass": "UniverseUnchartedAllStar",
+				"Properties": "RTID(universe_uncharted_allstar_props_1@CurrentLevel)",
+				"ResourceGroups": [
+					"ZombieModernAllStarGroup",
+					"PlantThymeWarp"
+				],
+				"AudioGroups": [
+					"ZombieModernAllStarAudio"
+				],
+				"AnimRigClass": "ZombieAnimRig_UniverseUnchartedAllStar",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MODERN_ALLSTAR",
+				"HomeWorld": "modern",
+				"Placeable": true,
+				"BoardAlmanac": false,
+				"Resistences": [
+					0,
+					1,
+					0,
+					0,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(football_mech@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(disco_mech@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mech_cone@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(football_mech@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(disco_mech@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(pirate_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(steam_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(heian_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(pirate_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(steam_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(heian_armor4@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(fairy_tale_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zombie_pumpkin@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zombie_pumpkin_wizard@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(fairy_tale_armor4@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zombie_pumpkin@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(zombie_pumpkin_wizard@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8JitteredEvent0"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(BigGarg@CurrentLevel)",
+						"Row": 3
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"heian_gargantuar_props_1"
+			],
+			"objclass": "ZombieGargantuarProps",
+			"objdata": {
+				"Speed": 0.16,
+				"Hitpoints": 36000,
+				"EatDPS": 0,
+				"CanSpawnPlantFood": true,
+				"ExplodesWhenMowed": true,
+				"IsValidPinchTarget": false,
+				"SizeType": "big",
+				"HeadDropFraction": 0,
+				"ArmDropFraction": -1,
+				"HitRect": {
+					"mX": 0,
+					"mY": 10,
+					"mWidth": 42,
+					"mHeight": 95
+				},
+				"AttackRect": {
+					"mX": 10,
+					"mY": 10,
+					"mWidth": 50,
+					"mHeight": 95
+				},
+				"HypnoshroomEffectOffset": {
+					"x": 0,
+					"y": 120
+				},
+				"AlmanacScale": 0.8,
+				"AlmanacOffset": {
+					"x": 0,
+					"y": 70
+				},
+				"Cost": 150,
+				"FirstWave": 5,
+				"WavePointCost": 1500,
+				"Weight": 3000,
+				"ImpType": "heian_ninja",
+				"MinPosXThrowImp": 400,
+				"ThrowImpDuration": 1,
+				"ImpTargetColumn": 4,
+				"ImpApex": 250,
+				"ImpSpawnOffset": {
+					"x": -100,
+					"y": 2,
+					"z": 115
+				},
+				"ImpFlightTime": 1.5,
+				"SmashDuration": 2,
+				"SmashDamage": 1500,
+				"StaticArtImageAsset": "IMAGE_GARGANTUAR",
+				"ArtScale": 0.55,
+				"HealthThresholdToImpAmmoLayers": [
+					{
+						"HealthPercentThrowImp": 0.65,
+						"ProjectileLayersToHide": [
+							"zombie_imp_skull",
+							"zombie_imp_jaw",
+							"zombie_imp_arm_inner_lower",
+							"zombie_imp_arm_inner_upper",
+							"zombie_imp_arm_outer_lower",
+							"zombie_imp_arm_outer_upper_01",
+							"zombie_imp_arm_outer_upper_02",
+							"zombie_imp_arms_outer_upper",
+							"zombie_imp_eye",
+							"zombie_imp_eye_sm",
+							"zombie_imp_hand_inner",
+							"zombie_imp_hand_outer",
+							"zombie_imp_leg_inner_lower",
+							"zombie_imp_leg_inner_upper",
+							"zombie_imp_leg_outer_lower",
+							"zombie_imp_leg_outer_upper",
+							"zombie_imp_pupil",
+							"zombie_imp_torso",
+							"zombie_imp_waist",
+							"zombie_imp_toe_outer",
+							"zombie_imp_toe_inner",
+							"zombie_net_animation",
+							"zombie_imp_head_top",
+							"zombie_imp_helm_jaw",
+							"zombie_imp_helm_jaw_lion_fur",
+							"zombie_Bubblegun_imp_arms_outer_upper",
+							"_Zombie_Imp_Walk_Overlay",
+							"_Zombie_Imp_Walk",
+							"_Zombie_Imp_Toss_Layer",
+							"_Zombie_Imp_Toss",
+							"_Zombie_Imp_Smash_Layer",
+							"_Zombie_Imp_Smash",
+							"_Zombie_Imp_Idle_Overlay",
+							"_Zombie_Imp_Idle",
+							"_zombie_imp_head_walk",
+							"_zombie_imp_head_toss",
+							"_zombie_imp_head_top",
+							"_zombie_imp_head_smash",
+							"_zombie_imp_head_idle",
+							"_zombie_imp_head_Die",
+							"_Zombie_Imp_Die_Layer",
+							"_Zombie_Imp_Die"
+						]
+					}
+				],
+				"ArtCenter": {
+					"x": 90,
+					"y": 125
+				},
+				"ShadowOffset": {
+					"x": 5,
+					"y": 0,
+					"z": 1.4
+				},
+				"GroundTrackName": "ground_swatch",
+				"ZombieStats": [
+					{
+						"Type": "toughness",
+						"Value": "toughness7"
+					},
+					{
+						"Type": "speed",
+						"Value": "speed3"
+					}
+				],
+				"ZombieLevelStats": [
+					{
+						"AttackLevel": 1,
+						"HitPointsLevel": 1
+					},
+					{
+						"AttackLevel": 2,
+						"HitPointsLevel": 2
+					},
+					{
+						"AttackLevel": 3,
+						"HitPointsLevel": 3
+					},
+					{
+						"AttackLevel": 4.5,
+						"HitPointsLevel": 4.5
+					},
+					{
+						"AttackLevel": 5,
+						"HitPointsLevel": 5
+					}
+				],
+				"SoundOnIdle": "Play_Zomb_Egypt_Gargantuar_Mvmt_Idle",
+				"SoundOnAsh": "Play_Zomb_Global_Gargantuar_Mvmt_Death_Ash",
+				"SoundOnElectrocute": "Play_Zomb_Global_Gargantuar_Mvmt_Shock",
+				"EnableEliteImmunities": true,
+				"EnableEliteScale": true,
+				"EliteScale": 1.2
+			}
+		},
+		{
+			"aliases": [
+				"BigGarg"
+			],
+			"objclass": "ZombieType",
+			"objdata": {
+				"TypeName": "heian_gargantuar",
+				"ZombieClass": "ZombieGargantuar",
+				"Properties": "RTID(heian_gargantuar_props_1@CurrentLevel)",
+				"ResourceGroups": [
+					"ZombieHeianGargantuarGroup",
+					"ZombieGargantuarEffects",
+					"ZombieHeianNinjaGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Gargantuar",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_HEIAN_GARGANTUAR",
+				"BoardAlmanac": true,
+				"RecommendPlants": [
+					"iceburg",
+					"cypripedium",
+					"cherry_bomb"
+				],
+				"HomeWorld": "heian",
+				"Resistences": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			}
+		}
+	],
+	"version": 1
+}
